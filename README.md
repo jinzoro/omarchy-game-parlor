@@ -10,7 +10,7 @@
 [![GitHub Issues](https://img.shields.io/github/issues/jinzoro/omarchy-game-parlor?style=flat-square)](https://github.com/jinzoro/omarchy-game-parlor/issues)
 ![Last Commit](https://img.shields.io/github/last-commit/jinzoro/omarchy-game-parlor?style=flat-square)
 ![Repo Size](https://img.shields.io/github/repo-size/jinzoro/omarchy-game-parlor?style=flat-square)
-![License](https://img.shields.io/github/license/jinzoro/omarchy-game-parlor?style=flat-square)
+
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
